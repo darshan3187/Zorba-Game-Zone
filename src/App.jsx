@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
+import { Analytics } from '@vercel/analytics/react';
 import { 
   Menu, X, ChevronDown, Gamepad2, MonitorPlay, 
   Trophy, Users, Star, Clock, Zap, Target, 
@@ -820,6 +821,7 @@ function App() {
         <Contact />
       </main>
       <Footer />
+      <Analytics />
     </div>
   );
 }
